@@ -1,0 +1,7 @@
+workflows:
+default-workflow:
+environment:
+flutter: stable
+scripts:
+- flutter pub get
+- flutter build apk --release
